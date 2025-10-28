@@ -1,0 +1,3 @@
+nohup python3 poll_meter.py &
+ps -aux | grep python3
+
